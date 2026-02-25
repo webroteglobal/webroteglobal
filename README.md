@@ -1,16 +1,34 @@
-## Hi there 👋
+# Webrote
 
-<!--
-**webroteglobal/webroteglobal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Engineering High-Performance Web Systems
 
-Here are some ideas to get you started:
+Security. Performance. Scalability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+Webrote is a performance-focused web engineering brand dedicated to building secure, scalable and high-performance web systems.
+
+We believe performance is not a plugin.  
+Scalability is not an afterthought.  
+Infrastructure matters.
+
+---
+
+## Focus Areas
+
+- Performance Engineering  
+- Infrastructure Architecture  
+- WordPress & WooCommerce Optimization  
+- Scalable E-commerce Systems  
+- Caching & Load Handling Strategies  
+
+---
+
+## Philosophy
+
+Most websites are built to launch.  
+Few are engineered to scale.
+
+---
+
+🌐 https://www.webrote.com
